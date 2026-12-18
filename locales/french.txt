@@ -1,0 +1,113 @@
+Vous avez décidé de rester pour m’affronter ? Vous le regretterez, général. Préparez-vous à mourir !
+La tigresse s’apprête à bondir, général.
+Pour la Chine ! Chargez !
+Mes troupes sont prêtes à attaquer vos défenses.
+Sentez la terre trembler sous les pas de mon dragon d’acier !
+Vos défenses ne valent rien face à mes troupes.
+Nous voici face à face sur le champ d’honneur.
+Nous agissons pour le bien de la Chine.
+Voyons de quelle trempe vous êtes, général.
+C’était votre dernière attaque ! Cette vague va briser vos défenses et réduire votre pitoyable armée en poussière !
+La puissance de la Chine s’abat sur vous.
+Vos faibles troupes ne sont pas de taille à affronter mes guerriers.
+Vous avez commencé ce combat. Je vais le terminer.
+Attaquez cet imbécile ! Pas de prisonniers !
+Deux guerriers s’affrontent. Qui peut prédire l’issue du combat ? Moi. Vous tomberez, général.
+Une bataille perdue d’avance ne mérite pas d’être livrée. Que faites-vous donc ici ?
+La colère seule ne mène pas loin. Mais la colère et une colonne de chars… voilà qui change tout.
+Vous êtes au bout du rouleau et vous découvrez à peine qu’il est en feu.
+La danse des combats est étrange et brève. La nôtre a été étrangement brève.
+Vous n’avez pas bien réfléchi à votre stratégie. Dommage.
+Cette stratégie vous conduira à la défaite.
+Votre conduite ne sert pas les intérêts de votre peuple.
+Je vous accorde un instant pour réfléchir à votre prochain coup.
+Un homme sage sait quand battre en retraite. Ce n’est visiblement pas votre cas.
+Tôt ou tard, tous s’inclinent devant moi.
+Vous ne résisterez pas à ma puissance.
+Un seul homme ne peut vaincre la Chine.
+Méditons un instant avant de décider de la suite.
+N’adoptez pas une tactique que vous n’avez pas les moyens de soutenir.
+Le suicide n’est pas une tactique, général.
+Vos bâtiments sont balayés comme des bambous dans un ouragan.
+Vos hommes fuyaient la caserne quand nous l’avons rasée.
+On ne fabrique pas la guerre en usine. Votre usine d’armement ne fabrique plus rien du tout.
+Votre aérodrome est cloué au sol.
+Vos défenses tombent comme des brins d’herbe.
+Votre centre de commandement est détruit. Où vous cachez-vous maintenant ?
+Avec tant de bâtiments perdus, je pensais que vous auriez déjà capitulé.
+Vous n’alliez tout de même pas détruire ma caserne sans subir ma colère !
+Je dois reconstruire cette usine d’armement. Profitez de ma faiblesse, elle sera de courte durée.
+Bulldozers, reconstruisez l’aérodrome avant le retour de nos MiG !
+Nos défenses cèdent ! Repoussez les envahisseurs !
+Vous avez fait assez de dégâts. À mon tour.
+Prenez mon centre de commandement si vous voulez. La bataille continue.
+Nous vengerons tous ces MiG que vous avez abattus.
+Le prix de cette guerre est trop élevé. À vous de payer.
+La Chine a beaucoup de soldats, mais trop sont tombés. Je vous rendrai votre cruauté au décuple !
+Prenez tous les puits de pétrole que vous voulez. Vous n’aurez pas le temps d’en profiter.
+Cette plate-forme d’artillerie est facile à contourner.
+Vous comptez sur la raffinerie pour gagner en efficacité ? Une bonne stratégie aurait été plus utile.
+Quelque chose bouge aux abords de ma base.
+Je vous vois approcher de ma base.
+Entrez dans ma base et vous ne vivrez pas assez longtemps pour le regretter.
+Vos troupes peuvent entrer dans ma base. Elles n’en ressortiront pas.
+Ces ressources sont sous ma protection.
+Pourquoi vous obstiner à attaquer par les flancs ?
+Attaque intéressante, mais elle échouera contre moi.
+Attaque courageuse. Hélas, le courage seul ne me vaincra pas.
+Seul un fou emploierait cette tactique.
+Partez avant de provoquer ma colère.
+Je vois ce que vous faites. Je ne vous laisserai pas faire.
+Fuyez avant que je lâche mes hordes sur vous !
+Nous approchons de votre base. Comment comptez-vous la défendre ?
+Êtes-vous prêt à subir notre assaut ? Nous allons le découvrir.
+Vos défenses sont insuffisantes.
+Nous allons maintenant raser votre base.
+Vos ressources seront bientôt à moi.
+Je prends possession de ce derrick au nom de la Chine.
+Vos flancs sont exposés. Erreur fatale.
+Mes troupes ont infiltré vos défenses. Nous allons en finir.
+Votre production d’énergie a chuté. Priez pour que cette erreur ne vous soit pas fatale.
+Sans électricité, vous ne pourrez pas défendre votre base.
+Vos ressources sont épuisées. Il est temps de reconnaître votre défaite.
+Vous avez mis mes ressources à rude épreuve. Je vais venir chercher les vôtres.
+La tempête de SCUD est une arme de lâche. J’attendais mieux de vous.
+Vous me forcez à construire mon propre silo nucléaire.
+Ce canon à particules est redoutable, mais il n’arrêtera pas la Chine.
+Tant de défenses… Voilà qui témoigne de votre respect pour l’ennemi.
+Vous ne construirez jamais plus de chars que la Chine.
+Nos avions seront aussi nombreux que les vôtres. Votre supériorité aérienne est imaginaire.
+Vos hommes sont en infériorité numérique. Ne cherchez pas à rivaliser avec les hordes chinoises.
+Votre base est devenue immense. Une cible parfaite pour une frappe nucléaire.
+Gardes rouges, dispersez-vous ! Missiles SCUD en approche !
+Vos missiles nucléaires ne peuvent rien contre nous.
+Non ! Votre rayon de particules ne fera que nous blesser. Nous n’oublierons pas cela !
+Cachez-vous dans ces bâtiments. Un char Dragon viendra peut-être vous rendre visite.
+Les exploits du colonel Burton sont légendaires, mais il est seul.
+Vous avez retourné l’un de nos agents Lotus Noir. Sa formation ne changera pas le cours de la bataille.
+Le tireur Kell se joint au combat. Ne comptez pas sur sa furtivité pour vous sauver.
+Quelle folie de construire un aérodrome ! Seuls des chars pourraient vous sauver.
+Vous avez eu raison de construire une usine d’armement.
+Cette caserne n’est qu’un début. Il vous en faudra plus pour me vaincre.
+Si vous comptez vendre vos bâtiments, pourquoi les construire ?
+Vous ne me vaincrez pas si facilement.
+Votre avantage ne durera pas.
+Je refuse de céder devant un adversaire comme vous.
+Ce n’est pas fini. Je m’en remettrai.
+Je reconnais ma défaite. Votre tactique était supérieure, général.
+Ma supériorité tactique vous mène à la défaite.
+Vous perdez cette bataille. Mieux vaut capituler avec honneur que vous obstiner.
+Votre fin approche, général.
+Pourquoi résister à l’inévitable ?
+L’ombre du dragon annonce le début de votre défaite.
+Il est temps d’accepter votre défaite.
+Il est temps que le dragon se relève.
+Il n’y a aucune honte à reconnaître ses faiblesses.
+Vous n’êtes pas prêt à m’affronter. Revenez une fois votre formation terminée.
+Pourquoi courez-vous à votre perte ?
+Voilà un combat intéressant. Peut-être me défierez-vous de nouveau.
+Perfectionnez votre technique et revenez me défier.
+Bienvenue, général. J’espère que vous êtes prêt à m’affronter.
+Vos victoires témoignent de votre talent, mais mes généraux n’avaient ni ma ruse ni mon expérience.
+Vous saurez bientôt ce que signifie affronter le dragon.
+
